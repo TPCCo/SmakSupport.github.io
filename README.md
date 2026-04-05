@@ -32,7 +32,3 @@ A: Yes. All users see ads.
 
 **Q: What is TheSmak all about?**
 A: It’s a fun parody of the social media we all secretly want—chaotic, quirky, and ready for your content.
-
-If you want, I can **also make a playful HTML/CSS version** that looks like a tiny parody social media page straight out of a TV show—perfect to drop as your App Store Support URL.
-
-Do you want me to do that next?
